@@ -48,6 +48,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Jotform Apps](https://www.jotform.com/apps/)** | No-code app builder focused on forms, workflows, and rapid mobile/web application creation. | From $34/mo (billed annually) | Starter plan (5 active forms/apps, 100 submissions/mo, 100MB upload space, Jotform branding) | ~$434.7M valuation / ~$145M annual revenue |
 | **[Bond](https://bond.ai/)** | AI-first no-code builder that generates full applications from natural language prompts. | Custom pricing (Request quote) | No free tier available | ~$23M valuation / ~$10M annual revenue |
 | **[snill.ai](https://snill.ai/)** | AI no-code builder that turns a plain-language description into a complete business system with a relational database, dashboards, workflows, REST API, webhooks, and access control. | From $19/user/month (Pro) | Free plan: 1 user, 2 apps, 1,000 records, 100MB storage, 10 AI requests/day | Private startup (Codehooks AS, Norway; team behind restdb.io / codehooks.io) |
+| **[Greta.sh](https://greta.sh/)** | AI app builder that turns a plain-English description into a full-stack web app (frontend, backend, database) and deploys it to a live URL, with chat-based iteration. | From $20/mo list (Starter; welcome discount shown on pricing page) | Free plan: 5 credits daily, code viewer, 3 design systems | Private startup (Questera / Quest Labs, San Francisco) |
 
 ### 🎯 Advanced & Specialized Platforms
 
